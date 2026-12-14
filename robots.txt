@@ -1,0 +1,10 @@
+User-agent: *
+Allow: /
+Disallow: /wordpress/
+Disallow: /misc/
+Disallow: /inforunners/
+Disallow: /card/
+Disallow: /resume.pdf
+Disallow: /resume_2022.pdf
+
+Sitemap: https://brentonwalker.com/sitemap.xml
